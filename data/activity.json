@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-11-16T15:41:51.111Z",
-  "year": 7169,
-  "last30": 905,
+  "generatedAt": "2026-11-23T18:02:56.744Z",
+  "year": 7363,
+  "last30": 982,
   "activeDays30": 29,
-  "streak": 29,
+  "streak": 1,
   "bestStreak": 43,
   "weeks": [
-    32,
     86,
     118,
     148,
@@ -21,9 +20,10 @@
     228,
     347,
     132,
-    35
+    212,
+    63
   ],
-  "weekStart": "2026-08-02",
+  "weekStart": "2026-08-09",
   "pullRequests": 80,
   "repos": 4,
   "languages": [
